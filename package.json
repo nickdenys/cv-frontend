@@ -12,9 +12,11 @@
     "@tailwindcss/vite": "^4.1.13",
     "astro": "^5.14.1",
     "astro-icon": "^1.1.5",
+    "sanitize-html": "^2.19.0",
     "tailwindcss": "^4.1.13"
   },
   "devDependencies": {
-    "@iconify-json/material-symbols": "^1.2.40"
+    "@iconify-json/material-symbols": "^1.2.40",
+    "@types/sanitize-html": "^2.16.2"
   }
 }
