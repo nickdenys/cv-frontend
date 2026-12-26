@@ -17,6 +17,6 @@ const { className, style, project } = Astro.props;
 					<Icon name="material-symbols:arrow-outward" />
 				</span>
 		</h3>
-		<p class="text-sm text-pretty">{project.description}</p>
+		<div class="text-sm text-pretty" set:html={project.description} />
 	</div>
 </a>
