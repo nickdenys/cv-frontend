@@ -3,6 +3,7 @@ import Item from '../components/cv/Item.astro';
 import Section from '../components/cv/Section.astro';
 import WorkExperience from '../components/cv/WorkExperience.astro';
 import Layout from '../layouts/Layout.astro';
+import { cleanHtml } from '../utils/cms';
 
 const API_BASE_URL = import.meta.env.API_BASE_URL;
 
@@ -140,7 +141,7 @@ const SkillsData = [
 	<meta slot="head" name="robots" content="noindex, nofollow" />
 	<div class="px-8 py-28 max-w-[600px] box-content mx-auto min-h-dvh md:justify-center flex flex-col" slot="main">
 		<h1 class="font-display text-[4rem] leading-[0.85]">{profileData.data.title}</h1>
-		<div class="mt-8" set:html={profileData.data.bio}></div>
+		<div class="mt-8" set:html={cleanHtml(profileData.data.bio)}></div>
 
 		<div class="space-y-15 mt-15">
 			<Section title="Skills">
