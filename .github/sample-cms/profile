@@ -1,0 +1,10 @@
+{
+  "data": {
+    "title": "Sample Person",
+    "bio": "<p>Sample bio</p><script>alert('sample-attack')</script>",
+    "links": [
+      { "title": "Safe link", "url": "https://example.com", "handle": "example" },
+      { "title": "Unsafe link", "url": "javascript:alert('sample-attack')", "handle": "unsafe" }
+    ]
+  }
+}
