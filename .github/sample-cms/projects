@@ -1,0 +1,11 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "title": "Sample project",
+      "description": "<p onclick=\"alert('sample-attack')\">Sample description</p>",
+      "image": null,
+      "url": "javascript:alert('sample-attack')"
+    }
+  ]
+}
